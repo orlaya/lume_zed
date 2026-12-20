@@ -1,0 +1,16 @@
+[package]
+name = "lume_zed"
+version = "0.0.1"
+edition = "2024"
+publish = false
+
+[lib]
+path = "lume.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7.0"
+
+# Zed builds this by itself from the planted copy, so it's never
+# part of plume's workspace.
+[workspace]

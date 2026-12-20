@@ -6,6 +6,12 @@ schema_version = 1
 authors = ["Sarah Hawkless <abc@xyz.com>"]
 repository = "https://github.com/orlaya/lume_zed"
 
+# LMY and LMD have extensions of their own, though only this one
+# has the server, so they need it installed too.
+[language_servers.lume]
+name = "Lume"
+languages = ["Lume", "LMY", "LMD"]
+
 [grammars.lume]
 repository = "https://github.com/orlaya/lume_tree"
 commit = "cd3d7e2c632069053070bd37521a217794e42b8e"
