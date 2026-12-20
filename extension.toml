@@ -8,4 +8,4 @@ repository = "https://github.com/orlaya/lume_zed"
 
 [grammars.lume]
 repository = "https://github.com/orlaya/lume_tree"
-commit = "5e9a9cff450d19868d4bd9c131bf418fdbe99bb3"
+commit = "cd3d7e2c632069053070bd37521a217794e42b8e"
